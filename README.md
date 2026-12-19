@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/frahaman786/Leetcode-Practice/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/frahaman786/Leetcode-Practice/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/frahaman786/Leetcode-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/frahaman786/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/frahaman786/Leetcode-Practice/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/frahaman786/Leetcode-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/frahaman786/Leetcode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/frahaman786/Leetcode-Practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/frahaman786/Leetcode-Practice/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/frahaman786/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/frahaman786/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/frahaman786/Leetcode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/frahaman786/Leetcode-Practice/tree/master/0242-valid-anagram) |
@@ -132,11 +134,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/frahaman786/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/frahaman786/Leetcode-Practice/tree/master/0455-assign-cookies) |
 | [1122-relative-sort-array](https://github.com/frahaman786/Leetcode-Practice/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/frahaman786/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/frahaman786/Leetcode-Practice/tree/master/1122-relative-sort-array) |
 ## Bit Manipulation
 |  |
@@ -167,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/frahaman786/Leetcode-Practice/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/frahaman786/Leetcode-Practice/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/frahaman786/Leetcode-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/frahaman786/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/frahaman786/Leetcode-Practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/frahaman786/Leetcode-Practice/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/frahaman786/Leetcode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
