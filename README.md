@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/frahaman786/Leetcode-Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/frahaman786/Leetcode-Practice/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/frahaman786/Leetcode-Practice/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/frahaman786/Leetcode-Practice/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/frahaman786/Leetcode-Practice/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/frahaman786/Leetcode-Practice/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/frahaman786/Leetcode-Practice/tree/master/0832-flipping-an-image) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/frahaman786/Leetcode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/frahaman786/Leetcode-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/frahaman786/Leetcode-Practice/tree/master/0152-maximum-product-subarray) |
+| [0338-counting-bits](https://github.com/frahaman786/Leetcode-Practice/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/frahaman786/Leetcode-Practice/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
